@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor CV</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #e8f0ff, #f9fbff);
+      color: #222;
+    }
+    header {
+      background: linear-gradient(135deg, #0a6ebd, #3fa9f5);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    #langBtn {
+      background: white;
+      color: #0a6ebd;
+      font-weight: bold;
+    }
+    .container {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+    }
+    .buttons button {
+      padding: 30px 20px;
+      font-size: 17px;
+      border: none;
+      border-radius: 16px;
+      background: white;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .buttons button:hover {
+      background: linear-gradient(135deg, #0a6ebd, #3fa9f5);
+      color: white;
+      transform: translateY(-8px) scale(1.02);
+    }
+    footer {
+      background: #0a6ebd;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+    footer a {
+      color: #e8f0ff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: 500;
+    }
+    footer p {
+      margin: 10px 0;
+      font-size: 15px;
+    }
+  .section {
+      display: none;
+      background: white;
+      padding: 30px;
+      margin-top: 40px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+    .section h2 {
+      margin-top: 0;
+      color: #0a6ebd;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dr. Cherfi Oumeima</h1>
+    <p>Bienvenue sur mon profil professionnel. Vous trouverez ici un aperçu de mon parcours académique, de mon expérience et de mes compétences dans le domaine médical.</p>
+  </header>
+
+  <div class="container">
+    <div class="buttons">
+      <button onclick="showSection('info')">Informations Personnelles</button>
+      <button onclick="showSection('profil')">Profil Professionnel</button>
+      <button onclick="showSection('formation')">Formation</button>
+      <button onclick="showSection('competences')">Compétences Clés</button>
+      <button onclick="showSection('autres')">Informations Complémentaires</button>
+    </div>
+
+    <div id="info" class="section">
+      <h2>Informations Personnelles</h2>
+      <p><strong>Nom et Prénom :</strong> CHERFI OUMEIMA </p>
+      <p><strong>Téléphone :</strong> 0779-27-61-46</p>
+      <p><strong>Email :</strong> drcherfioumeima@gmail.com</p>
+      <p><strong>Adresse :</strong>  1 Nov 1954/ DiDouche Mourad/ Constantine</p>
+    </div>
+
+    <div id="profil" class="section">
+      <h2>Profil Professionnel</h2>
+      <p>Médecin généraliste diplômée, motivée et sérieuse, avec une bonne formation clinique acquise durant les stages hospitaliers. Capable de travailler en équipe, d’assurer la prise en charge des patients et désireuse de développer davantage ses compétences pratiques.
+</p>
+    </div>
+
+    <div id="formation" class="section">
+      <h2>Formation</h2>
+      <ul>
+        <li>Doctorat en Médecine Générale</li>
+        <li>Faculté de Médecine : Université de Constantine 3 Salah Boubnidar </li>
+        <li>Année d’obtention : 2025 </li>
+        <li>Stages hospitaliers (Internat): Formation clinique complète effectuée au sein des services suivants :</li>
+        <li>* Médecine Interne (EPH Didouche Mourad) :
+           Assurer l'examen clinique et le suivi rigoureux des patients atteints de pathologies chroniques. </li>
+        <li>* Gynécologie – Obstétrique (CHU Constantine) :
+         Effectuer le suivi des grossesses et assister aux accouchements et au bloc opératoire.</li>
+        <li>* Pédiatrie (EPH Didouche Mourad) :
+         Gérer et traiter les affections pédiatriques courantes et prendre en charge les urgences pédiatriques. </li>
+        <li>* Chirurgie Générale (EPH Didouche Mourad) :
+         Participer aux soins pré- et post-opératoires et assister l’équipe au bloc opératoire. </li>
+      </ul>
+    </div>
+
+    <div id="competences" class="section">
+      <h2>Compétences Clés</h2>
+
+      <h3>Langues</h3>
+      <ul>
+        <li>Arabe : Langue maternelle</li>
+        <li>Français : Courant (Langue d'étude et de communication professionnelle)</li>
+        <li>Anglais : Bon niveau (Compréhension scientifique) </li>
+      </ul>
+
+      <h3>Compétences Transversales</h3>
+      <ul>
+        <li>Travail efficace en équipe pluridisciplinaire.</li>
+        <li>Sens des responsabilités et rigueur professionnelle.</li>
+        <li>Bonne capacité d’adaptation aux environnements stressants.</li>
+        <li>Communication claire et empathique.</li>
+      </ul>
+
+      <h3>Informatique et Logiciels</h3>
+      <ul>
+        <li>* Maîtrise des outils bureautiques : Microsoft Word, Excel, PowerPoint </li>
+        <li>* Logiciels Hospitaliers (Dossier Patient Informatisé - DPI) : Familiarité avec les systèmes de gestion des dossiers médicaux (Patient Management Systems) pour l'enregistrement des données, l'accès aux antécédents et la prescription électronique</li>
+        <li>* Recherche & Base de données : Utilisation courante d'Internet et des bases de données scientifiques pour la mise à jour des connaissances</li>
+      </ul>
+
+      <h3>Compétences Médicales et Techniques</h3>
+      <ul>
+        <li>* Examen clinique et suivi rigoureux des patients, prise en charge initiale des urgences médicales.</li>
+        <li>* Interprétation des résultats de laboratoire et d'imagerie.</li>
+        <li>* Maîtrise des protocoles de soins et de l'éthique médicale.</li>
+      </ul>
+    </div>
+
+    <div id="autres" class="section">
+      <h2>Informations Complémentaires</h2>
+      <p><strong>Disponibilité :</strong>Immédiate – Temps plein.</p>
+      <p><strong>Centres d’intérêt :</strong>Développement professionnel, formation médicale continue, lecture scientifique.</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>📞 0779-27-61-46</p>
+    <p>✉️ drcherfioumeima@gmail.com</p>
+    </footer>
+
+<script>
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+  }
+</script>
+
+</body>
+
+</body>
+</html>
